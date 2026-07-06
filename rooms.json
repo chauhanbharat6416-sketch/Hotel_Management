@@ -1,0 +1,12 @@
+[
+  { "id": "R101", "name": "Harbor Single", "type": "Single", "floor": 1, "price": 89, "capacity": 1, "amenities": ["Wi-Fi", "Desk", "City view"] },
+  { "id": "R104", "name": "Harbor Single", "type": "Single", "floor": 1, "price": 89, "capacity": 1, "amenities": ["Wi-Fi", "Desk"] },
+  { "id": "R210", "name": "Garden Double", "type": "Double", "floor": 2, "price": 129, "capacity": 2, "amenities": ["Wi-Fi", "Garden view", "Mini bar"] },
+  { "id": "R212", "name": "Garden Double", "type": "Double", "floor": 2, "price": 129, "capacity": 2, "amenities": ["Wi-Fi", "Balcony"] },
+  { "id": "R305", "name": "Aldergate Suite", "type": "Suite", "floor": 3, "price": 219, "capacity": 3, "amenities": ["Wi-Fi", "Lounge area", "Soaking tub", "City view"] },
+  { "id": "R308", "name": "Aldergate Suite", "type": "Suite", "floor": 3, "price": 219, "capacity": 3, "amenities": ["Wi-Fi", "Lounge area", "Balcony"] },
+  { "id": "R401", "name": "Penthouse Loft", "type": "Penthouse", "floor": 4, "price": 349, "capacity": 4, "amenities": ["Wi-Fi", "Private terrace", "Kitchenette", "Skyline view"] },
+  { "id": "R110", "name": "Courtyard Double", "type": "Double", "floor": 1, "price": 119, "capacity": 2, "amenities": ["Wi-Fi", "Courtyard view"] },
+  { "id": "R220", "name": "Garden Double", "type": "Double", "floor": 2, "price": 129, "capacity": 2, "amenities": ["Wi-Fi", "Garden view"] },
+  { "id": "R315", "name": "Aldergate Suite", "type": "Suite", "floor": 3, "price": 219, "capacity": 3, "amenities": ["Wi-Fi", "Lounge area", "Soaking tub"] }
+]
